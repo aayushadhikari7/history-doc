@@ -1,0 +1,101 @@
+[
+  {
+    "id": "agricultural-revolution",
+    "title": "Neolithic Revolution",
+    "date": { "startYear": -10000, "endYear": -4000, "display": "c. 10,000 BC" },
+    "summary": "Transition from hunting/gathering to agriculture and settlements.",
+    "details": "This fundamental change allowed for the development of permanently settled villages and later cities. It paved the way for a population boom and labor specialization.",
+    "significance": 10,
+    "location": { "region": "Fertile Crescent", "name": "Unknown" },
+    "tags": ["Agriculture", "Settlement", "Revolution"],
+    "connections": { "leadsTo": ["rise-of-sumer", "rise-of-egypt", "rise-of-indus"] }
+  },
+  {
+    "id": "rise-of-sumer",
+    "title": "Rise of Sumer",
+    "date": { "startYear": -4500, "endYear": -1900, "display": "c. 4500 BC" },
+    "summary": "First civilization in southern Mesopotamia (modern Iraq).",
+    "details": "Sumerians developed city-states, irrigation, and writing.",
+    "significance": 9,
+    "location": { "region": "Mesopotamia", "name": "Unknown" },
+    "tags": ["Civilization", "Irrigation", "Writing"],
+    "connections": { "parent": "agricultural-revolution", "leadsTo": ["invention-of-writing"] }
+  },
+  {
+    "id": "invention-of-writing",
+    "title": "Invention of Writing",
+    "date": { "startYear": -3500, "endYear": -3000, "display": "c. 3500-3000 BC" },
+    "summary": "Development of cuneiform script in Sumer.",
+    "details": "Used first for accounting/admin, then for laws, history, and literature.",
+    "significance": 10,
+    "location": { "region": "Mesopotamia", "name": "Unknown" },
+    "tags": ["Writing", "Cuneiform", "Records"],
+    "connections": { "parent": "rise-of-sumer" }
+  },
+  {
+    "id": "rise-of-egypt",
+    "title": "Rise of Ancient Egypt",
+    "date": { "startYear": -3100, "endYear": -332, "display": "c. 3100 BC" },
+    "summary": "Formation of the first Egyptian dynasties along the Nile.",
+    "details": "Pharaohs unified Upper and Lower Egypt. Advanced architecture, agriculture, and trade developed.",
+    "significance": 10,
+    "location": { "region": "Nile River Valley", "name": "Egypt" },
+    "tags": ["Dynasty", "Pharaohs", "Architecture"],
+    "connections": { "parent": "agricultural-revolution", "leadsTo": ["pyramids-built"] }
+  },
+  {
+    "id": "pyramids-built",
+    "title": "Construction of the Pyramids",
+    "date": { "startYear": -2600, "endYear": -2500, "display": "c. 2600 BC" },
+    "summary": "The Great Pyramids of Giza are built.",
+    "details": "Monumental tombs for pharaohs; demonstrated advanced engineering.",
+    "significance": 9,
+    "location": { "region": "Giza, Egypt", "name": "Giza" },
+    "tags": ["Architecture", "Tombs", "Engineering"],
+    "connections": { "parent": "rise-of-egypt" }
+  },
+  {
+    "id": "rise-of-indus",
+    "title": "Rise of Indus Valley Civilization",
+    "date": { "startYear": -3300, "endYear": -1300, "display": "c. 3300 BC" },
+    "summary": "Urban civilization in modern Pakistan and northwest India.",
+    "details": "Cities like Harappa and Mohenjo-Daro had planned streets, drainage, and trade networks.",
+    "significance": 9,
+    "location": { "region": "Indus Valley", "name": "Pakistan/India" },
+    "tags": ["Urban", "Trade", "Drainage"],
+    "connections": { "parent": "agricultural-revolution", "leadsTo": ["indus-writing-system"] }
+  },
+  {
+    "id": "indus-writing-system",
+    "title": "Indus Script",
+    "date": { "startYear": -2600, "endYear": -1900, "display": "c. 2600-1900 BC" },
+    "summary": "Undeciphered writing system of Indus Valley Civilization.",
+    "details": "Used for trade and possibly administrative records.",
+    "significance": 7,
+    "location": { "region": "Indus Valley", "name": "Pakistan/India" },
+    "tags": ["Writing", "Undeciphered", "Trade"],
+    "connections": { "parent": "rise-of-indus" }
+  },
+  {
+    "id": "rise-of-china",
+    "title": "Rise of Early China",
+    "date": { "startYear": -2070, "endYear": -1600, "display": "c. 2070 BC" },
+    "summary": "Xia dynasty marks the beginning of Chinese civilization.",
+    "details": "Development of agriculture, bronze metallurgy, and early political systems.",
+    "significance": 8,
+    "location": { "region": "Yellow River", "name": "China" },
+    "tags": ["Xia Dynasty", "Bronze", "Agriculture"],
+    "connections": { "parent": "agricultural-revolution", "leadsTo": ["shang-dynasty"] }
+  },
+  {
+    "id": "shang-dynasty",
+    "title": "Shang Dynasty",
+    "date": { "startYear": -1600, "endYear": -1046, "display": "c. 1600 BC" },
+    "summary": "Second Chinese dynasty known for bronze, oracle bones, and urban centers.",
+    "details": "Developed writing, ancestor worship, and early state formation.",
+    "significance": 9,
+    "location": { "region": "Yellow River", "name": "China" },
+    "tags": ["Shang Dynasty", "Bronze", "Oracle Bones"],
+    "connections": { "parent": "rise-of-china" }
+  }
+]
